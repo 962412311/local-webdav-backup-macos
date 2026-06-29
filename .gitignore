@@ -1,0 +1,6 @@
+backups/
+logs/
+config/
+launchd/
+scripts/
+.DS_Store
